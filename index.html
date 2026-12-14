@@ -1,325 +1,350 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jéssica Meles | Tecnologia & Marketing Digital</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jéssica Meles | Marketing digital, sites e sistemas</title>
+<meta name="description" content="Transformo seu Instagram em vitrine de vendas. Marketing digital, sites, sistemas e aulas de informática. Peça sua análise grátis do perfil.">
+<meta property="og:title" content="Jéssica Meles | Marketing digital, sites e sistemas">
+<meta property="og:description" content="Transformo seu Instagram em vitrine de vendas. Peça sua análise grátis do perfil.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0807">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0807'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23D6B36A' font-family='Georgia,serif' font-style='italic'%3EJM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <style>
-  :root{
-    --black:#000000;
-    --surface:rgba(255,255,255,0.05);
-    --surface-2:rgba(255,255,255,0.08);
-    --gold:#eccd73;
-    --purple:#592d8c;
-    --purple-deep:#26123f;
-    --white:#ffffff;
-    --line:rgba(255,255,255,0.14);
-    --muted:rgba(255,255,255,0.68);
-    --radius:16px;
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;color:var(--white);
-    background:
-      radial-gradient(circle at 15% 0%, rgba(89,45,140,0.55), transparent 55%),
-      linear-gradient(180deg, #000000 0%, #150a24 35%, #2c1547 70%, #592d8c 130%);
-    background-attachment:fixed;
-    font-family:'Inter',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3{font-family:'Fraunces',serif;margin:0;letter-spacing:-0.01em;}
-  a{color:inherit;}
-  .mono{font-family:'JetBrains Mono',monospace;}
-  .wrap{max-width:1100px;margin:0 auto;padding:0 24px;}
-  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;}
-  ::selection{background:var(--gold);color:var(--black);}
-
-  header.site{position:sticky;top:0;z-index:50;background:rgba(0,0,0,0.75);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
-  nav.wrap{display:flex;align-items:center;justify-content:space-between;height:76px;}
-  .brand{font-family:'Fraunces',serif;font-size:19px;font-weight:600;}
-  .brand em{font-style:normal;color:var(--gold);}
-  nav .links{display:flex;gap:30px;align-items:center;font-size:14px;color:var(--muted);}
-  nav .links a{text-decoration:none;transition:color .2s;}
-  nav .links a:hover{color:var(--gold);}
-  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:14.5px;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:1px solid transparent;}
-  .btn:hover{transform:translateY(-1px);}
-  .btn-primary{background:var(--gold);color:var(--black);box-shadow:0 10px 26px -8px rgba(236,205,115,0.5);}
-  .btn-primary:hover{box-shadow:0 12px 30px -6px rgba(236,205,115,0.65);}
-  .btn-ghost{border-color:var(--line);color:var(--white);}
-  .btn-ghost:hover{border-color:var(--gold);color:var(--gold);}
-  .btn-nav{padding:11px 20px;font-size:13.5px;}
-
-  .hero{padding:80px 0 64px;position:relative;overflow:hidden;}
-  .hero::before{
-    content:"";position:absolute;top:-160px;right:-140px;width:480px;height:480px;border-radius:50%;
-    background:radial-gradient(circle, rgba(89,45,140,0.55), transparent 70%);pointer-events:none;
-  }
-  .hero-grid{display:grid;grid-template-columns:1.05fr 0.85fr;gap:56px;align-items:center;position:relative;}
-  .eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--gold);letter-spacing:.06em;display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;text-transform:uppercase;}
-  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block;}
-  .hero h1{font-size:46px;line-height:1.14;font-weight:600;}
-  .hero h1 em{font-style:italic;color:var(--gold);}
-  .hero p.lead{color:var(--muted);font-size:17.5px;max-width:480px;margin:22px 0 32px;}
-  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:36px;}
-  .stat-row{display:flex;gap:30px;flex-wrap:wrap;}
-  .stat b{display:block;font-family:'Fraunces',serif;font-size:22px;font-weight:600;}
-  .stat span{font-size:12.5px;color:var(--muted);}
-
-  .seal-wrap{display:flex;align-items:center;justify-content:center;position:relative;}
-  .seal{width:100%;max-width:360px;}
-  .seal .ring-text{fill:rgba(255,255,255,0.55);font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:3px;}
-  @media(prefers-reduced-motion:no-preference){
-    .seal .rotating{animation:spin 26s linear infinite;transform-origin:200px 200px;}
-  }
-  @keyframes spin{to{transform:rotate(360deg);}}
-
-  .quotes{padding:16px 0 88px;}
-  .quotes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
-  .qcard{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;}
-  .qcard p{font-family:'Fraunces',serif;font-size:19px;font-weight:600;margin:0 0 10px;}
-  .qcard span{font-size:12px;color:rgba(255,255,255,0.55);font-family:'JetBrains Mono',monospace;}
-
-  section{padding:92px 0;border-top:1px solid var(--line);}
-  .section-head{max-width:580px;margin-bottom:52px;}
-  .section-head h2{font-size:33px;font-weight:600;}
-  .section-head p{color:var(--muted);margin-top:14px;font-size:16px;}
-
-  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
-  .pillar{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;}
-  .pillar .tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;padding:5px 12px;border-radius:999px;display:inline-block;}
-  .pillar.tech .tag{background:rgba(236,205,115,0.15);color:var(--gold);}
-  .pillar.mkt .tag{background:rgba(89,45,140,0.35);color:#d8bdf7;}
-  .pillar h3{font-size:25px;margin:16px 0 12px;font-weight:600;}
-  .pillar p.desc{color:var(--muted);font-size:15px;margin-bottom:22px;}
-  .pillar ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
-  .pillar li{display:flex;gap:10px;font-size:14.5px;}
-  .pillar.tech li::before{content:"→";color:var(--gold);flex-shrink:0;}
-  .pillar.mkt li::before{content:"→";color:#c9a3f0;flex-shrink:0;}
-
-  .process{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
-  .step{position:relative;padding-top:6px;}
-  .step .num{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--black);background:var(--gold);border-radius:999px;padding:4px 13px;display:inline-block;margin-bottom:18px;font-weight:600;}
-  .step h3{font-size:19px;font-weight:600;margin-bottom:10px;}
-  .step p{color:var(--muted);font-size:14.5px;margin:0;}
-
-  .audience{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
-  .aud-card{border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;font-size:14.5px;background:var(--surface-2);color:var(--muted);}
-  .aud-card b{display:block;font-family:'Fraunces',serif;font-size:16px;margin-bottom:8px;color:var(--white);font-weight:600;}
-
-  .final-cta{background:linear-gradient(135deg, var(--purple), var(--black));border:1px solid var(--line);border-radius:22px;padding:66px 50px;text-align:center;position:relative;overflow:hidden;}
-  .final-cta h2{font-size:35px;font-weight:600;max-width:660px;margin:0 auto 16px;}
-  .final-cta p{color:var(--muted);max-width:480px;margin:0 auto 32px;font-size:16px;}
-  .final-note{margin-top:18px;font-size:12.5px;color:var(--muted);font-family:'JetBrains Mono',monospace;}
-
-  footer{border-top:1px solid var(--line);padding:38px 0;}
-  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;}
-  footer p{font-size:13px;color:var(--muted);margin:0;}
-  footer .fbrand{font-family:'Fraunces',serif;font-size:15px;font-weight:600;}
-  footer a.ig{color:var(--gold);text-decoration:none;font-weight:600;}
-  footer a.ig{
-    color:var(--gold);
-    text-decoration:none;
-    font-weight:600;
+@property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
+:root{
+  --bg:#0A0807; --br1:#17100C; --br2:#21160F; --br3:#2E1F15;
+  --gold:#D6B36A; --gold2:#EBD197; --gold-soft:#BFA878;
+  --text:#F1E7D6; --muted:#C9BBA3;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:dark;
 }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.14;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 48px);margin-inline:auto}
+em{font-style:italic;color:var(--gold)}
 
-/* COLE O CSS RESPONSIVO AQUI */
+/* topo */
+header{position:sticky;top:0;z-index:30;background:rgba(10,8,7,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(214,179,106,.14)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-family:var(--serif);font-size:29px;font-weight:600;text-decoration:none}
+nav{display:flex;align-items:center;gap:30px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--gold2)}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.09em;text-transform:uppercase;padding:16px 30px;border-radius:999px;transition:transform .25s,background .25s,color .25s,border-color .25s}
+.btn-gold{background:var(--gold);color:#120C08}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-line{border:1px solid var(--gold-soft);color:var(--text)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold2);transform:translateY(-2px)}
+nav .btn{padding:11px 22px;font-size:13px;color:#120C08}
+nav .btn:hover{color:#120C08}
 
-@media (max-width:768px){
+/* hero */
+.hero{position:relative;overflow:hidden;padding:84px 0 120px}
+.glow{position:absolute;border-radius:50%;pointer-events:none;filter:blur(14px)}
+.glow.a{width:680px;height:680px;right:-140px;top:-120px;background:radial-gradient(circle,rgba(214,179,106,.22),transparent 65%);animation:drift 16s ease-in-out infinite alternate}
+.glow.b{width:520px;height:520px;left:-200px;bottom:-200px;background:radial-gradient(circle,rgba(74,46,28,.55),transparent 65%);animation:drift 20s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-60px,50px) scale(1.12)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.eyebrow{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
+h1{margin-top:20px;font-family:var(--serif);font-weight:500;font-size:clamp(46px,6.4vw,90px);line-height:1.02;letter-spacing:-.01em}
+.lead{margin-top:28px;max-width:33em;color:var(--muted);font-size:20px}
+.actions{margin-top:38px;display:flex;flex-wrap:wrap;gap:14px}
+.note{margin-top:18px;font-size:15px;color:var(--gold-soft)}
 
-    .hero-grid{
-        grid-template-columns:1fr;
-    }
+/* vitrine */
+.vitrine{justify-self:center;width:min(380px,100%);animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.frame{position:relative;border-radius:190px 190px 24px 24px;padding:54px 28px 32px;background:linear-gradient(180deg,var(--br2),var(--br1));box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(214,179,106,.08)}
+.frame::before,.panel::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--ang),rgba(214,179,106,.25) 0 55%,var(--gold2) 80%,rgba(214,179,106,.25) 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 7s linear infinite;pointer-events:none}
+@keyframes spin{to{--ang:360deg}}
+.top{display:flex;align-items:center;gap:14px}
+.avatar{width:62px;height:62px;border-radius:50%;background:var(--br3);border:1px solid var(--gold-soft);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:26px;color:var(--gold)}
+.handle{font-weight:600;font-size:17px}
+.count{font-size:14px;color:var(--muted)}
+.pname{margin-top:20px;font-weight:600;font-size:16px}
+.frame ul{list-style:none;margin-top:6px;font-size:16px;line-height:1.7}
+.fake-btn{margin-top:22px;display:block;text-align:center;text-decoration:none;background:var(--gold);color:#120C08;font-weight:600;font-size:15px;padding:12px;border-radius:10px}
+.cap{margin-top:22px;text-align:center;font-family:var(--serif);font-style:italic;font-size:20px;color:var(--gold-soft)}
 
-    .quotes-grid{
-        grid-template-columns:1fr;
-    }
+/* números */
+.stats{border-block:1px solid rgba(214,179,106,.18);background:var(--br1)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.stat{padding:38px 28px;border-left:1px solid rgba(214,179,106,.18)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-family:var(--serif);font-weight:500;font-size:60px;line-height:1;color:var(--gold)}
+.stat span{display:block;margin-top:8px;color:var(--muted);font-size:16px}
 
-    .pillars{
-        grid-template-columns:1fr;
-    }
+/* faixa em movimento */
+.marquee{overflow:hidden;padding:22px 0;border-bottom:1px solid rgba(214,179,106,.18)}
+.track{display:flex;width:max-content;animation:run 32s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{font-family:var(--serif);font-size:28px;color:var(--gold-soft);padding-right:36px;white-space:nowrap}
+.track span i{font-style:normal;color:var(--gold);padding-left:36px}
+@keyframes run{to{transform:translateX(-50%)}}
 
-    .process{
-        grid-template-columns:1fr;
-    }
+/* frases */
+.frases{padding:104px 0}
+.frases .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.q{background:var(--br1);border:1px solid rgba(214,179,106,.16);border-radius:20px;padding:30px 24px;display:flex;flex-direction:column;justify-content:space-between;min-height:260px;transition:transform .3s,border-color .3s}
+.q:hover{transform:translateY(-6px);border-color:rgba(214,179,106,.55)}
+.q p{font-family:var(--serif);font-size:28px;line-height:1.2;font-weight:500}
+.q small{margin-top:24px;color:var(--gold-soft);font-size:14px}
 
-    .audience{
-        grid-template-columns:1fr;
-    }
+/* seções */
+section{padding:0 0 112px}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4.6vw,58px);line-height:1.08;max-width:17em}
+.sub{margin-top:18px;max-width:38em;color:var(--muted)}
+.kicker{margin-bottom:14px;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
 
-    nav.wrap{
-        flex-direction:column;
-        height:auto;
-        padding:20px;
-        gap:20px;
-    }
+.servicos .grid{margin-top:52px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+.card{background:var(--br1);border:1px solid rgba(214,179,106,.14);border-radius:22px;padding:34px 30px;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(214,179,106,.5)}
+.card.main{background:var(--br2);border-color:rgba(214,179,106,.4)}
+.card h3{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.15}
+.card p{margin-top:10px;color:var(--muted);font-size:16.5px}
+.card ul{margin-top:18px;list-style:none;font-size:16.5px}
+.card li{padding:9px 0;border-top:1px solid rgba(241,231,214,.1)}
 
-    nav .links{
-        flex-wrap:wrap;
-        justify-content:center;
-    }
+.analise .panel{position:relative;background:var(--br1);border-radius:30px;padding:64px;display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.analise .btn{margin-top:30px}
+.fine{margin-top:14px;font-size:15px;color:var(--gold-soft)}
+.passos{list-style:none;display:grid;gap:28px;align-content:center}
+.passos li{display:grid;grid-template-columns:56px 1fr;gap:16px}
+.passos .n{font-family:var(--serif);font-size:40px;line-height:1;color:var(--gold)}
+.passos strong{display:block;font-size:19px}
+.passos span{color:var(--muted);font-size:16.5px}
 
-    .hero h1{
-        font-size:32px;
-    }
+.quem .grid{margin-top:48px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.item{background:var(--br1);border-left:2px solid var(--gold);border-radius:0 18px 18px 0;padding:26px 28px;transition:background .3s}
+.item:hover{background:var(--br2)}
+.item h3{font-family:var(--serif);font-weight:600;font-size:28px}
+.item p{margin-top:6px;color:var(--muted);font-size:16.5px}
 
+.final{text-align:center}
+.final h2,.final .sub{margin-inline:auto}
+.final .btn{margin-top:36px;position:relative;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(214,179,106,.5)}70%,100%{box-shadow:0 0 0 22px rgba(214,179,106,0)}}
+footer{padding:44px 0 56px;border-top:1px solid rgba(214,179,106,.18);color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer .nm{font-family:var(--serif);font-size:25px;color:var(--text)}
+footer a{color:var(--gold2)}
+
+/* entradas (só com JS) */
+.js .hero .lead,.js .hero h1,.js .hero .eyebrow,.js .hero .actions,.js .hero .note{opacity:0;transform:translateY(22px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.js .hero .eyebrow{animation-delay:.05s}.js .hero h1{animation-delay:.2s}.js .hero .lead{animation-delay:.4s}.js .hero .actions{animation-delay:.55s}.js .hero .note{animation-delay:.7s}
+@keyframes up{to{opacity:1;transform:none}}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.1s}.js .reveal.d2{transition-delay:.2s}.js .reveal.d3{transition-delay:.3s}
+
+@media (max-width:900px){
+  body{font-size:17px}
+  nav a:not(.btn){display:none}
+  .hero{padding:48px 0 80px}
+  .hero .wrap{grid-template-columns:1fr;gap:56px}
+  .frases .grid{grid-template-columns:1fr 1fr}
+  .servicos .grid,.quem .grid,.analise .panel{grid-template-columns:1fr}
+  .analise .panel{padding:36px 26px;gap:40px}
+  .stats .wrap{grid-template-columns:1fr}
+  .stat{border-left:0;border-top:1px solid rgba(214,179,106,.18);padding:26px 0}
+  .stat:first-child{border-top:0}
+  section{padding-bottom:80px}.frases{padding:72px 0}
 }
-
+@media (max-width:560px){.frases .grid{grid-template-columns:1fr}.q{min-height:0}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal,.js .hero *{opacity:1!important;transform:none!important}
+  html{scroll-behavior:auto}
+}
 </style>
-</style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<header class="site">
-  <nav class="wrap">
-    <div class="brand">Jéssica <em>Meles</em></div>
-    <div class="links">
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#topo">Jéssica <em>Meles</em></a>
+    <nav aria-label="Principal">
       <a href="#servicos">Serviços</a>
-      <a href="#processo">Como funciona</a>
-      <a href="#contato">Contato</a>
-    </div>
-    <a class="btn btn-primary btn-nav" href="#contato">CONTATO</a>
-  </nav>
+      <a href="#analise">Análise grátis</a>
+      <a href="#quem">Para quem é</a>
+      <a class="btn btn-gold" href="#contato">Contato</a>
+    </nav>
+  </div>
 </header>
 
-<main>
-  <section class="hero wrap">
-    <div class="hero-grid">
-      <div>
-        <div class="eyebrow">Engenharia da Computação · Tecnologia · Marketing Digital</div>
-        <h1>Tecnologia e presença <em>online</em>, no mesmo lugar.</h1>
-        <p class="lead">Sou Jéssica Meles, formada em engenheira da computação. Crio sites, sistemas e treinamentos para o seu negócio funcionar melhor — e cuido do Instagram, Google, WhatsApp Business e Facebook para o seu negócio ser encontrado.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="#contato">CONVERSAR AGORA</a>
-          <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
-        </div>
-        <div class="stat-row">
-          <div class="stat"><b>2+</b><span>Áreas de atuação, um só ponto de contato</span></div>
-          <div class="stat"><b>4</b><span>Canais de marketing digital cobertos</span></div>
-          <div class="stat"><b>100%</b><span>Engenharia da computação</span></div>
-        </div>
-      </div>
-      <div class="seal-wrap">
-        <svg class="seal" viewBox="0 0 400 400" role="img" aria-label="Selo com as iniciais JM, representando engenharia, tecnologia e marketing digital">
-          <circle cx="200" cy="200" r="188" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="1.5" opacity="0.5"/>
-          <circle cx="200" cy="200" r="150" fill="var(--purple)" opacity="0.18"/>
-          <circle cx="200" cy="200" r="118" fill="var(--purple-deep)" stroke="var(--gold)" stroke-width="2"/>
-          <g class="rotating">
-            <path id="ringpath" fill="none" d="M 200,200 m -166,0 a 166,166 0 1,1 332,0 a 166,166 0 1,1 -332,0"/>
-            <text class="ring-text">
-              <textPath href="#ringpath" startOffset="0%">TECNOLOGIA · MARKETING DIGITAL · ENGENHARIA · TECNOLOGIA · MARKETING DIGITAL · ENGENHARIA ·</textPath>
-            </text>
-          </g>
-          <text x="200" y="222" text-anchor="middle" font-family="Fraunces, serif" font-size="86" font-weight="600" fill="var(--gold)">JM</text>
-        </svg>
-      </div>
-    </div>
-  </section>
-
-  <section class="quotes wrap">
-    <div class="quotes-grid">
-      <div class="qcard"><p>"Informática não é decorar. É resolver problemas"</p><span>@jessicamelesmtk</span></div>
-      <div class="qcard"><p>"Não é só um perfil. É a sua marca."</p><span>@jessicamelesmtk</span></div>
-      <div class="qcard"><p>"Não é só postar. É saber o que comunicar."</p><span>@jessicamelesmtk</span></div>
-    </div>
-  </section>
-
-  <section id="servicos">
+<main id="topo">
+  <div class="hero">
+    <div class="glow a"></div><div class="glow b"></div>
     <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">O QUE EU FAÇO</div>
-        <h2>Duas frentes que trabalham juntas: a estrutura por trás e a presença por fora.</h2>
-        <p>Você não precisa contratar um profissional para cada canal. Cuido da base técnica e da presença online do seu negócio.</p>
-      </div>
-      <div class="pillars">
-        <div class="pillar tech">
-          <span class="tag">Tecnologia</span>
-          <h3>Sites, sistemas e suporte</h3>
-          <p class="desc">A estrutura que sustenta o seu negócio funcionando de verdade.</p>
-          <ul>
-            <li>Criação de sites</li>
-            <li>Sistemas sob medida para empresas</li>
-            <li>Suporte contínuo em sistemas</li>
-            <li>Aulas e treinamentos de informática</li>
-          </ul>
+      <div>
+        <p class="eyebrow">Marketing digital · Sites · Sistemas</p>
+        <h1>Transformo seu Instagram em <em>vitrine de vendas.</em></h1>
+        <p class="lead">Sou Jéssica Meles, formada em Engenharia da Computação. Cuido do seu Instagram, crio sites e sistemas e ensino informática, para o seu negócio ser encontrado e funcionar melhor.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="https://wa.me/5554981455645?text=Oi%2C%20J%C3%A9ssica!%20Vim%20pelo%20seu%20site%20e%20quero%20minha%20an%C3%A1lise%20gr%C3%A1tis%20do%20perfil.%20Meu%20%40%20%C3%A9%3A%20">Quero minha análise grátis</a>
+          <a class="btn btn-line" href="#servicos">Ver serviços</a>
         </div>
-        <div class="pillar mkt">
-          <span class="tag">Marketing Digital</span>
-          <h3>Presença online que gera resultado</h3>
-          <p class="desc">Criação, configuração e otimização dos canais onde seu cliente já está.</p>
+        <p class="note">Sem compromisso. Você recebe 3 pontos de melhoria para o seu perfil.</p>
+      </div>
+
+      <div class="vitrine" aria-label="Exemplo de perfil no Instagram">
+        <div class="frame">
+          <div class="top">
+            <div class="avatar" aria-hidden="true">JM</div>
+            <div><div class="handle">jessicamelesmkt</div><div class="count">5,9 mil seguidores</div></div>
+          </div>
+          <div class="pname">Jéssica Meles | Marketing digital</div>
           <ul>
-            <li>Instagram</li>
-            <li>Google (perfil e presença de busca)</li>
+            <li>Transformo seu Instagram em vitrine de vendas</li>
+            <li>Marketing • Sites • Sistemas</li>
+            <li>Engenharia da Computação</li>
+            <li>Quero minha análise grátis</li>
+          </ul>
+          <a class="fake-btn" href="https://www.instagram.com/jessicamelesmkt" target="_blank" rel="noopener">Ver no Instagram</a>
+        </div>
+        <p class="cap">Perfil claro é perfil que vende.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat reveal"><b><span data-n="5.9" data-d="1" data-suf=" mil">5,9 mil</span></b><span>Pessoas acompanham o meu Instagram</span></div>
+      <div class="stat reveal d1"><b><span data-n="4" data-suf="">4</span></b><span>Canais cobertos: Instagram, Google, WhatsApp e Facebook</span></div>
+      <div class="stat reveal d2"><b><span data-n="3" data-suf="">3</span></b><span>Frentes que trabalham juntas: marketing, sites e aulas</span></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Marketing digital<i>·</i>Sites<i>·</i>Sistemas<i>·</i>Instagram<i>·</i>Informática<i>·</i>JM<i>·</i></span>
+      <span>Marketing digital<i>·</i>Sites<i>·</i>Sistemas<i>·</i>Instagram<i>·</i>Informática<i>·</i>JM<i>·</i></span>
+      <span>Marketing digital<i>·</i>Sites<i>·</i>Sistemas<i>·</i>Instagram<i>·</i>Informática<i>·</i>JM<i>·</i></span>
+      <span>Marketing digital<i>·</i>Sites<i>·</i>Sistemas<i>·</i>Instagram<i>·</i>Informática<i>·</i>JM<i>·</i></span>
+    </div>
+  </div>
+
+  <div class="frases">
+    <div class="wrap grid">
+      <div class="q reveal"><p>Sua bio não precisa ser bonita. Precisa ser entendida.</p><small>@jessicamelesmkt</small></div>
+      <div class="q reveal d1"><p>Não é só crescer. É crescer com estratégia.</p><small>@jessicamelesmkt</small></div>
+      <div class="q reveal d2"><p>Não é só aparecer. É ser lembrada.</p><small>@jessicamelesmkt</small></div>
+      <div class="q reveal d3"><p>Não é só vender. É gerar desejo.</p><small>@jessicamelesmkt</small></div>
+    </div>
+  </div>
+
+  <section class="servicos" id="servicos">
+    <div class="wrap">
+      <p class="kicker reveal">O que eu faço</p>
+      <h2 class="reveal">Três frentes que trabalham juntas pelo seu <em>negócio.</em></h2>
+      <p class="sub reveal">Você não precisa de um profissional para cada coisa. Cuido da presença online e da tecnologia por trás dela.</p>
+      <div class="grid">
+        <article class="card main reveal">
+          <h3>Marketing digital</h3>
+          <p>Estratégia e gestão dos canais onde o seu cliente já está.</p>
+          <ul>
+            <li>Instagram: bio, destaques, conteúdo e calendário</li>
+            <li>Google: perfil da empresa e presença na busca</li>
             <li>WhatsApp Business</li>
             <li>Facebook</li>
           </ul>
-        </div>
+        </article>
+        <article class="card reveal d1">
+          <h3>Sites e sistemas</h3>
+          <p>A base técnica para o negócio funcionar.</p>
+          <ul><li>Sites e landing pages</li><li>Sistemas sob medida</li><li>Suporte contínuo</li></ul>
+        </article>
+        <article class="card reveal d2">
+          <h3>Aulas de informática</h3>
+          <p>Passo a passo simples, sem medo do computador.</p>
+          <ul><li>Word, Excel e PowerPoint</li><li>Google, Drive e nuvem</li><li>WhatsApp Web e internet</li></ul>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="processo">
+  <section class="analise" id="analise">
     <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">COMO FUNCIONA</div>
-        <h2>3 passoa sem mistério.</h2>
-      </div>
-      <div class="process">
-        <div class="step">
-          <span class="num">01</span>
-          <h3>Conversa de diagnóstico</h3>
-          <p>Você me conta o que precisa — seja um sistema, um site ou presença online — e eu escuto antes de sugerir qualquer coisa.</p>
+      <div class="panel reveal">
+        <div>
+          <p class="kicker">Para começar</p>
+          <h2>Análise grátis do seu <em>perfil.</em></h2>
+          <p class="sub">Eu olho o seu Instagram como um cliente olharia e te mostro o que ajustar para ele vender mais.</p>
+          <a class="btn btn-gold" href="https://wa.me/5554981455645?text=Oi%2C%20J%C3%A9ssica!%20Vim%20pelo%20seu%20site%20e%20quero%20minha%20an%C3%A1lise%20gr%C3%A1tis%20do%20perfil.%20Meu%20%40%20%C3%A9%3A%20">Pedir minha análise</a>
+          <p class="fine">Também vale comentar QUERO no meu post fixado no Instagram.</p>
         </div>
-        <div class="step">
-          <span class="num">02</span>
-          <h3>Plano sob medida</h3>
-          <p>Defino junto com você o que faz sentido: tecnologia, marketing digital, ou os dois.</p>
-        </div>
-        <div class="step">
-          <span class="num">03</span>
-          <h3>Execução e suporte</h3>
-          <p>Coloco em prática com clareza e continuo por perto para ajustes e suporte.</p>
-        </div>
+        <ol class="passos">
+          <li><span class="n">01</span><div><strong>Você me manda o seu @</strong><span>E conta em uma frase o que você vende.</span></div></li>
+          <li><span class="n">02</span><div><strong>Eu analiso bio, destaques e feed</strong><span>E gravo 3 pontos de melhoria, em vídeo ou áudio.</span></div></li>
+          <li><span class="n">03</span><div><strong>Você decide o próximo passo</strong><span>Aplicar sozinha ou contar comigo para cuidar do perfil.</span></div></li>
+        </ol>
       </div>
     </div>
   </section>
 
-  <section>
+  <section class="quem" id="quem">
     <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">PRA QUEM É</div>
-        <h2>Se você se identifica com algum ponto abaixo, vamos conversar.</h2>
-      </div>
-      <div class="audience">
-        <div class="aud-card"><b>Negócio sem site</b>Precisa de uma presença profissional online.</div>
-        <div class="aud-card"><b>Sistema manual demais</b>Perde tempo com processos que poderiam ser automatizados.</div>
-        <div class="aud-card"><b>Redes sociais confusas</b>Está no Instagram, Google e WhatsApp, mas sem estratégia.</div>
-        <div class="aud-card"><b>Equipe sem autonomia</b>Depende de terceiros pra tarefas simples de informática.</div>
+      <p class="kicker reveal">Para quem é</p>
+      <h2 class="reveal">Se algum destes pontos é o seu, vamos <em>conversar.</em></h2>
+      <div class="grid">
+        <div class="item reveal"><h3>Perfil que não vende</h3><p>Tem seguidores e curtidas, mas poucos clientes chamando.</p></div>
+        <div class="item reveal d1"><h3>Negócio sem site</h3><p>Precisa de uma presença profissional que explique o que você faz.</p></div>
+        <div class="item reveal"><h3>Processos manuais demais</h3><p>Perde tempo com tarefas que um sistema simples resolveria.</p></div>
+        <div class="item reveal d1"><h3>Equipe sem autonomia</h3><p>Depende de terceiros para tarefas básicas de informática.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="contato">
+  <section class="final" id="contato">
     <div class="wrap">
-      <div class="final-cta">
-        <div class="eyebrow" style="justify-content:center;">VAMOS COMEÇAR</div>
-        <h2>Vamos conversar sobre o seu negócio?</h2>
-        <p>Sem compromisso. Só uma conversa pra entender o que faz sentido pra você: tecnologia, marketing digital, ou os dois.</p>
-        <a class="btn btn-primary" href="https://wa.me/5554981455645?text=Oi%20Jéssica!%20Vim%20pela%20landing%20page%20e%20quero%20agendar%20uma%20conversa." target="_blank" rel="noopener">CONVERSAR NO WHATSAPP</a>
-        <div class="final-note"></div>
-      </div>
+      <h2 class="reveal">Vamos conversar sobre o seu <em>negócio?</em></h2>
+      <p class="sub reveal">Uma conversa sem compromisso para entender o que faz sentido para você: marketing digital, tecnologia ou os dois.</p>
+      <a class="btn btn-gold" href="https://wa.me/5554981455645?text=Oi%2C%20J%C3%A9ssica!%20Vim%20pelo%20seu%20site%20e%20quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio.">Conversar no WhatsApp</a>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span class="fbrand">Jéssica Meles</span>
-    <p>Engenharia da Computação · Sites & Sistemas · Marketing Digital</p>
-    <a class="ig" href="https://www.instagram.com/jessicamelesmtk" target="_blank" rel="noopener">@jessicamelesmtk →</a>
+    <div><div class="nm">Jéssica <em>Meles</em></div><div>Engenharia da Computação · Marketing digital · Sites e sistemas</div></div>
+    <a href="https://www.instagram.com/jessicamelesmkt" target="_blank" rel="noopener">@jessicamelesmkt no Instagram</a>
   </div>
 </footer>
 
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||reduce){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(list){
+    list.forEach(function(it){
+      if(!it.isIntersecting)return;
+      it.target.classList.add('in');io.unobserve(it.target);
+      var c=it.target.querySelector('[data-n]');if(c)count(c);
+    });
+  },{threshold:.2});
+  els.forEach(function(e){io.observe(e)});
+  function count(el){
+    var end=parseFloat(el.dataset.n),d=parseInt(el.dataset.d||'0',10),suf=el.dataset.suf||'',t0=null;
+    function step(t){
+      if(!t0)t0=t;var p=Math.min((t-t0)/1400,1),v=end*(1-Math.pow(1-p,3));
+      el.textContent=v.toFixed(d).replace('.',',')+suf;
+      if(p<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+})();
+</script>
 </body>
 </html>
